@@ -33,12 +33,7 @@ class Nimbus < Formula
   end
 
   def install
-    platform = if OS.mac?
-      Hardware::CPU.arm? ? "darwin-arm64" : "darwin-amd64"
-    else
-      Hardware::CPU.arm? ? "linux-arm64" : "linux-amd64"
-    end
-    bin.install "nimbus_1.2.1_#{platform}/nimbus"
+    bin.install "nimbus"
   end
 
   test do
